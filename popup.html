@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy PR</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 14px;
+        width: 300px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+          sans-serif;
+        font-size: 14px;
+        color: #1f2328;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 15px;
+        font-weight: 600;
+      }
+
+      label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+        cursor: pointer;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-bottom: 12px;
+      }
+
+      .field span {
+        font-size: 12px;
+        color: #656d76;
+      }
+
+      .field input[type="text"] {
+        padding: 6px 8px;
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      #detected {
+        font-size: 12px;
+        color: #656d76;
+        margin: -4px 0 12px;
+      }
+
+      button {
+        width: 100%;
+        margin-bottom: 8px;
+        padding: 8px 12px;
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+        background: #f6f8fa;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #f3f4f6;
+      }
+
+      #status {
+        min-height: 1.2em;
+        font-size: 12px;
+        color: #656d76;
+      }
+
+      .hint {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #656d76;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Easy PR</h1>
+    <label>
+      <input type="checkbox" id="auto-collapse-outdated" checked />
+      Auto-collapse outdated
+    </label>
+    <label>
+      <input type="checkbox" id="auto-collapse-mine" checked />
+      Auto-collapse if I replied last
+    </label>
+    <label>
+      <input type="checkbox" id="auto-expand-hidden" checked />
+      Auto-expand hidden conversations
+    </label>
+    <div class="field">
+      <span>GitHub username (optional)</span>
+      <input type="text" id="username" placeholder="Auto-detect from page" spellcheck="false" />
+    </div>
+    <p id="detected"></p>
+    <button type="button" id="first-unactioned">First unactioned feedback</button>
+    <button type="button" id="collapse-auto">Run now (same as toolbar)</button>
+    <button type="button" id="collapse-mine">Collapse my last replies</button>
+    <button type="button" id="collapse-outdated">Collapse outdated only</button>
+    <button type="button" id="collapse-all">Collapse all threads</button>
+    <p id="status" aria-live="polite"></p>
+    <p class="hint">Controls also appear at the top of the PR conversation tab.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>

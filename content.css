@@ -1,0 +1,115 @@
+#gprc-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 6px;
+  background: var(--bgColor-muted, #f6f8fa);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.gprc-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  cursor: pointer;
+  user-select: none;
+  color: var(--fgColor-default, #1f2328);
+}
+
+.gprc-toggle input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.gprc-username-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  flex: 1 1 220px;
+  min-width: 200px;
+  color: var(--fgColor-default, #1f2328);
+}
+
+.gprc-username-row input {
+  flex: 1;
+  min-width: 120px;
+  padding: 4px 8px;
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 6px;
+  font-size: 13px;
+  background: var(--bgColor-default, #fff);
+  color: var(--fgColor-default, #1f2328);
+}
+
+.gprc-detected {
+  flex: 1 1 100%;
+  font-size: 12px;
+  color: var(--fgColor-muted, #656d76);
+}
+
+.gprc-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.gprc-button {
+  padding: 5px 12px;
+  border: 1px solid var(--borderColor-default, #d0d7de);
+  border-radius: 6px;
+  background: var(--button-default-bgColor-rest, #f6f8fa);
+  color: var(--button-default-fgColor-rest, #24292f);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.gprc-button:hover {
+  background: var(--button-default-bgColor-hover, #f3f4f6);
+  border-color: var(--borderColor-muted, #d0d7de);
+}
+
+.gprc-button-primary {
+  background: #0969da;
+  color: #fff;
+  border-color: #0969da;
+}
+
+.gprc-button-primary:hover {
+  background: #0860ca;
+  border-color: #0860ca;
+}
+
+.gprc-highlight {
+  outline: 2px solid #0969da;
+  outline-offset: 3px;
+  border-radius: 6px;
+  scroll-margin-top: 80px;
+}
+
+.gprc-status {
+  flex: 1 1 100%;
+  min-height: 1.2em;
+  font-size: 12px;
+  color: var(--fgColor-muted, #656d76);
+}
+
+@media (min-width: 768px) {
+  .gprc-detected {
+    flex: 1 1 auto;
+  }
+
+  .gprc-status {
+    flex: 1 1 100%;
+    text-align: left;
+  }
+}
